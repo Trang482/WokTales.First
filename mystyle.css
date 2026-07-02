@@ -12,7 +12,7 @@ body {
     margin: 0;
     background-color: #fdf6ec;
     color: #333333;
-    background-image: url(../image/bg.jpg);
+    background-image: url(bg.jpg);
     background-repeat: no-repeat;
     background-position: center top;
     background-attachment: fixed;
@@ -233,7 +233,7 @@ h2 {
 
 /* ===== mark-list：行頭文字を画像に ===== */
 .mark-list {
-    list-style-image: url(../image/mark.gif);
+    list-style-image: url(mark.gif);
     padding-left: 24px;
     line-height: 2.2;
 }
@@ -450,54 +450,5 @@ footer a:active {
 @media (max-width: 600px) {
     nav li {
         width: 33.33%;
-    }
-}
-
-/* ===== 印刷用スタイル ===== */
-@media print {
-    body {
-        background-image: none;
-        background-color: #ffffff;
-        color: #000000;
-    }
-
-    nav,
-    .breadcrumb,
-    .sentou,
-    .toc,
-    footer {
-        display: none;
-    }
-
-    header {
-        background-color: #ffffff;
-        border-bottom: 2px solid #000000;
-    }
-
-    h1,
-    h1.subhead,
-    h2 {
-        color: #000000;
-        background-color: #ffffff;
-        text-shadow: none;
-        border-color: #000000;
-    }
-
-    .news-section,
-    .content-section,
-    .recipe-section,
-    .point-section {
-        border: 1px solid #999999;
-        box-shadow: none;
-        page-break-inside: avoid;
-    }
-
-    a {
-        color: #000000;
-        text-decoration: underline;
-    }
-
-    .main-image {
-        display: none;
     }
 }
