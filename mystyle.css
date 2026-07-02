@@ -1,0 +1,503 @@
+@charset "utf-8";
+
+/* ===== 全体 ===== */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Serif JP', Georgia, serif;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+    background-color: #fdf6ec;
+    color: #333333;
+    background-image: url(../image/bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-attachment: fixed;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ===== ヘッダー ===== */
+header {
+    background-color: #c0392b;
+    position: relative;
+}
+
+#header-inner {
+    width: 960px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.catch {
+    float: left;
+    padding: 10px 0;
+}
+
+/* ===== h1（共通） ===== */
+h1 {
+    color: #ffffff;
+    background-color: #c0392b;
+    border-bottom: 5px solid #e67e22;
+    text-align: center;
+    padding: 10px;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+}
+
+/* ===== メインイメージ ===== */
+.main-image {
+    text-align: center;
+    overflow: hidden;
+    clear: both;
+}
+
+.main-image img {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ===== ナビゲーション ===== */
+nav {
+    float: right;
+    height: 120px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+nav li {
+    display: inline;
+    float: left;
+    width: 110px;
+    height: 120px;
+    border-right: 1px solid rgba(255,255,255,0.3);
+}
+
+nav li a {
+    font-weight: bold;
+    display: block;
+    width: 110px;
+    height: 120px;
+    line-height: 120px;
+    text-align: center;
+    font-size: 0.82em;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.4);
+}
+
+/* ===== リンク疑似クラス（必ずこの順で） ===== */
+a:link {
+    color: #c0392b;
+    text-decoration: underline;
+}
+
+a:visited {
+    color: #922b21;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #e67e22;
+    text-decoration: none;
+}
+
+a:active {
+    color: #f39c12;
+    text-decoration: none;
+}
+
+/* nav内リンクは上書き */
+nav li a:link,
+nav li a:visited {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav li a:hover {
+    background-color: #e67e22;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav li a:active {
+    background-color: #f39c12;
+    color: #ffffff;
+}
+
+/* ===== main・article ===== */
+main {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+    clear: both;
+}
+
+article {
+    clear: both;
+}
+
+/* ===== page クラス ===== */
+.page {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+/* ===== h1 サブページ見出し ===== */
+h1.subhead {
+    background-color: #e67e22;
+    border-bottom: 5px solid #f39c12;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+}
+
+.dummy {
+    display: none;
+}
+
+/* ===== h2 ===== */
+h2 {
+    color: #ffffff;
+    background-color: #c0392b;
+    border-left: 6px solid #e67e22;
+    padding: 8px 14px;
+    margin: 0 0 14px 0;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    font-size: 1.05em;
+}
+
+/* ===== セクション共通 ===== */
+.news-section,
+.content-section,
+.recipe-section,
+.point-section {
+    background-color: #ffffff;
+    border: 1px solid #e8d5b7;
+    border-top: 3px solid #e67e22;
+    border-radius: 0 0 8px 8px;
+    padding: 18px 22px;
+    margin: 20px 0;
+}
+
+/* ===== ニュースリスト ===== */
+.news-list {
+    list-style-type: decimal;
+    padding-left: 20px;
+    line-height: 2.2;
+}
+
+.news-list li {
+    border-bottom: 1px dotted #e8d5b7;
+    padding-bottom: 4px;
+}
+
+.news-list li:last-child {
+    border-bottom: none;
+}
+
+.news-list time {
+    color: #c0392b;
+    font-weight: bold;
+    background-color: #fdebd0;
+    padding: 2px 7px;
+    border-radius: 3px;
+    margin-right: 8px;
+    font-size: 0.9em;
+}
+
+/* ===== コンテンツリスト ===== */
+.content-list {
+    list-style-type: none;
+    padding-left: 6px;
+    line-height: 2.4;
+}
+
+.content-list li {
+    padding: 4px 0;
+    border-bottom: 1px dashed #f0d9b5;
+}
+
+.content-list li:last-child {
+    border-bottom: none;
+}
+
+/* ===== mark-list：行頭文字を画像に ===== */
+.mark-list {
+    list-style-image: url(../image/mark.gif);
+    padding-left: 24px;
+    line-height: 2.2;
+}
+
+.mark-list li {
+    border-bottom: 1px dashed #e8d5b7;
+    padding-bottom: 2px;
+}
+
+.mark-list li:last-child {
+    border-bottom: none;
+}
+
+/* ===== 注記 ===== */
+.update-note {
+    color: #7b241c;
+    font-weight: bold;
+    background-color: #fdebd0;
+    padding: 8px 14px;
+    border-radius: 5px;
+    border-left: 4px solid #e67e22;
+    margin-top: 12px;
+    font-size: 0.92em;
+}
+
+/* ===== point-img：回り込み ===== */
+.point-img {
+    float: right;
+    margin-left: 16px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.15);
+}
+
+/* ===== sentou：先頭へ戻る ===== */
+.sentou {
+    clear: both;
+    text-align: right;
+    margin-top: 16px;
+    padding-top: 10px;
+    border-top: 1px dashed #e8d5b7;
+}
+
+.sentou a:link,
+.sentou a:visited {
+    color: #c0392b;
+    font-weight: bold;
+    font-size: 0.88em;
+    text-decoration: none;
+}
+
+.sentou a:hover {
+    color: #e67e22;
+    text-decoration: underline;
+}
+
+/* ===== パンくずリスト ===== */
+.breadcrumb {
+    list-style: none;
+    padding: 8px 0;
+    margin: 0 0 4px 0;
+    font-size: 0.88em;
+    color: #666;
+}
+
+.breadcrumb li {
+    display: inline;
+    margin-right: 4px;
+}
+
+.breadcrumb a:link {
+    color: #c0392b;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.breadcrumb a:visited {
+    color: #922b21;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #e67e22;
+    text-decoration: underline;
+}
+
+/* ===== 目次（toc） ===== */
+.toc {
+    background-color: #fff8f0;
+    border: 1px solid #e67e22;
+    border-top: 3px solid #c0392b;
+    border-radius: 0 0 8px 8px;
+    padding: 14px 18px;
+    margin: 16px 0 20px 0;
+    display: inline-block;
+    min-width: 220px;
+}
+
+.toc h2 {
+    font-size: 0.92em;
+    padding: 6px 10px;
+    margin-bottom: 10px;
+    border-left: 4px solid #e67e22;
+}
+
+.toc ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+.toc ul li {
+    padding: 4px 0;
+    border-bottom: 1px dotted #f0d9b5;
+    font-size: 0.88em;
+}
+
+.toc ul li:last-child {
+    border-bottom: none;
+}
+
+.toc ul li a:link {
+    color: #c0392b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.toc ul li a:visited {
+    color: #922b21;
+    text-decoration: none;
+}
+
+.toc ul li a:hover {
+    color: #e67e22;
+    text-decoration: underline;
+}
+
+/* ===== フッター ===== */
+footer {
+    background-color: #c0392b;
+    border-top: 4px solid #e67e22;
+    text-align: center;
+    padding: 14px 20px;
+    font-size: 0.82em;
+    color: #ffffff;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    clear: both;
+    line-height: 2;
+}
+
+footer a:link {
+    color: #fdebd0;
+    text-decoration: underline;
+}
+
+footer a:visited {
+    color: #f5cba7;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+footer a:active {
+    color: #f39c12;
+}
+
+/* ===== レスポンシブ ===== */
+@media (max-width: 959px) {
+    #header-inner {
+        width: 100%;
+    }
+
+    .catch {
+        float: none;
+        text-align: center;
+    }
+
+    nav {
+        float: none;
+        height: auto;
+    }
+
+    nav li {
+        width: 20%;
+        height: 50px;
+    }
+
+    nav li a {
+        width: 100%;
+        height: 50px;
+        line-height: 50px;
+        font-size: 0.72em;
+    }
+
+    .point-img {
+        float: none;
+        display: block;
+        margin: 0 auto 14px auto;
+    }
+
+    .main-image img {
+        max-width: 100%;
+    }
+
+    main {
+        max-width: 100%;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    nav li {
+        width: 33.33%;
+    }
+}
+
+/* ===== 印刷用スタイル ===== */
+@media print {
+    body {
+        background-image: none;
+        background-color: #ffffff;
+        color: #000000;
+    }
+
+    nav,
+    .breadcrumb,
+    .sentou,
+    .toc,
+    footer {
+        display: none;
+    }
+
+    header {
+        background-color: #ffffff;
+        border-bottom: 2px solid #000000;
+    }
+
+    h1,
+    h1.subhead,
+    h2 {
+        color: #000000;
+        background-color: #ffffff;
+        text-shadow: none;
+        border-color: #000000;
+    }
+
+    .news-section,
+    .content-section,
+    .recipe-section,
+    .point-section {
+        border: 1px solid #999999;
+        box-shadow: none;
+        page-break-inside: avoid;
+    }
+
+    a {
+        color: #000000;
+        text-decoration: underline;
+    }
+
+    .main-image {
+        display: none;
+    }
+}
