@@ -247,6 +247,44 @@ h2 {
     border-bottom: none;
 }
 
+/* ===== 食材比較表（table） ===== */
+.ingredient-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 16px 0;
+}
+
+.ingredient-table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: bold;
+    color: #c0392b;
+    padding-bottom: 8px;
+}
+
+.ingredient-table th,
+.ingredient-table td {
+    border: 1px solid #e8d5b7;
+    padding: 10px 12px;
+    vertical-align: middle;
+    text-align: left;
+}
+
+.ingredient-table th {
+    background-color: #e67e22;
+    color: #ffffff;
+}
+
+.ingredient-table td.category {
+    background-color: #fdebd0;
+    font-weight: bold;
+    text-align: center;
+}
+
+.ingredient-table tbody tr:nth-child(even) {
+    background-color: #fff8f0;
+}
+
 /* ===== 注記 ===== */
 .update-note {
     color: #7b241c;
@@ -445,10 +483,68 @@ footer a:active {
         max-width: 100%;
         padding: 10px;
     }
+
+    .ingredient-table {
+        font-size: 0.82em;
+    }
+
+    .ingredient-table th,
+    .ingredient-table td {
+        padding: 6px 8px;
+    }
 }
 
 @media (max-width: 600px) {
     nav li {
         width: 33.33%;
+    }
+}
+
+/* ===== 印刷用スタイル ===== */
+@media print {
+    body {
+        background-image: none;
+        background-color: #ffffff;
+        color: #000000;
+    }
+
+    nav,
+    .breadcrumb,
+    .sentou,
+    .toc,
+    footer {
+        display: none;
+    }
+
+    header {
+        background-color: #ffffff;
+        border-bottom: 2px solid #000000;
+    }
+
+    h1,
+    h1.subhead,
+    h2 {
+        color: #000000;
+        background-color: #ffffff;
+        text-shadow: none;
+        border-color: #000000;
+    }
+
+    .news-section,
+    .content-section,
+    .recipe-section,
+    .point-section {
+        border: 1px solid #999999;
+        box-shadow: none;
+        page-break-inside: avoid;
+    }
+
+    a {
+        color: #000000;
+        text-decoration: underline;
+    }
+
+    .main-image {
+        display: none;
     }
 }
