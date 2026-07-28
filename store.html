@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width">
+        <meta name="description" content="WokTales編集部が実際に訪れたベトナム料理店・食材店の情報を、エリアマップ形式で紹介するページです。">
+        <title>WokTales：お店情報</title>
+        <link rel="stylesheet" href="mystyle.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP&display=swap" rel="stylesheet">
+    </head>
+<body>
+
+    <header>
+        <div id="header-inner">
+            <div class="catch">
+                <a href="#pagetop">
+                    <img src="logo.png" width="400" height="120" alt="WokTales ロゴ" id="pagetop">
+                </a>
+            </div>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">トップ</a></li>
+                    <li><a href="contents1.html">レシピ</a></li>
+                    <li><a href="contents2.html">食材ガイド</a></li>
+                    <li><a href="contents3.html">食文化コラム</a></li>
+                    <li><a href="store.html">お店情報</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page">
+        <!-- パンくずリスト -->
+        <ul class="breadcrumb">
+            <li><a href="index.html">トップ</a></li>
+            <li>&nbsp;&gt;&nbsp;</li>
+            <li>お店情報</li>
+        </ul>
+
+        <div class="layout-with-aside">
+        <article class="main-content">
+            <!--validatorエラー対策-->
+            <h1 class="dummy"></h1>
+            <h1 class="subhead">お店情報：エリア別マップ</h1>
+
+            <section class="point-section" id="mapsec">
+                <h2>エリアマップから探す</h2>
+                <p>下の画像はエリア別の案内マップである。各エリアをクリックすると、そのエリアのお店情報にジャンプする。</p>
+                <img src="store_map.png" width="700" height="420" alt="WokTales お店情報エリアマップ" usemap="#storemap">
+                <map name="storemap">
+                    <area href="#tokyo" shape="rect" coords="40,90,300,230" alt="東京エリア" accesskey="1">
+                    <area href="#hiroshima" shape="circle" coords="520,160,95" alt="広島エリア" accesskey="2">
+                    <area href="#osaka" shape="rect" coords="40,280,300,390" alt="大阪エリア" accesskey="3">
+                </map>
+                <p class="sentou"><a href="#pagetop">▲このページの先頭へ</a></p>
+            </section>
+
+            <section class="content-section" id="tokyo">
+                <h2>東京エリア</h2>
+                <p>ベトナム料理店やアジア食材専門店が多く集まるエリアである。新大久保や高田馬場周辺には食材店が点在しており、フォー用の乾麺やナンプラーなどが手に入りやすい。</p>
+                <p class="sentou"><a href="#pagetop">▲このページの先頭へ</a></p>
+            </section>
+
+            <section class="content-section" id="hiroshima">
+                <h2>広島エリア</h2>
+                <p>広島市内にもベトナム料理店が徐々に増えており、留学生コミュニティを中心に情報交換が盛んである。地元スーパーの「アジアン食材」コーナーも充実してきている。</p>
+                <p class="sentou"><a href="#pagetop">▲このページの先頭へ</a></p>
+            </section>
+
+            <section class="content-section" id="osaka">
+                <h2>大阪エリア</h2>
+                <p>鶴橋・生野区周辺はアジア系食材店が多く、ベトナム食材を扱う店舗も見つけやすい。まとめ買いをするなら、通販と実店舗を併用するのがおすすめである。</p>
+                <p class="update-note">★情報は今後さらに充実させていく予定である。実際に訪れた店舗のレビューも随時追加する。</p>
+                <p class="sentou"><a href="#pagetop">▲このページの先頭へ</a></p>
+            </section>
+        </article>
+
+            <!-- サイドメニュー：第14回 Ch.9 aside要素の練習 -->
+            <aside class="side-menu">
+                <h1>関連記事</h1>
+                <ul>
+                    <li><a href="contents1.html">レシピ紹介：フォーの作り方</a></li>
+                    <li><a href="contents2.html">食材ガイド：日本で手に入るベトナム食材</a></li>
+                    <li><a href="index.html#news">トップページの最新情報</a></li>
+                </ul>
+                <p><span class="point-word">エリアマップ</span>から気になる地域のお店情報をチェックしよう。</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <small>&copy; <time datetime="2026">2026</time> WokTales. All Rights Reserved.</small>
+        <br><small>This site uses <a href="http://www.htmllint.net/html-lint/htmllint.html#" target="_blank">Another HTML-Lint5 Markup Validation Service</a>
+        and <a href="http://jigsaw.w3.org/css-validator/#validate_by_upload" target="_blank">W3C CSS Markup Validation Service</a>.</small>
+    </footer>
+
+</body>
+</html>

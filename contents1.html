@@ -26,7 +26,7 @@
                     <li><a href="contents1.html">レシピ</a></li>
                     <li><a href="contents2.html">食材ガイド</a></li>
                     <li><a href="contents3.html">食文化コラム</a></li>
-                    <li><a href="#">お店情報</a></li>
+                    <li><a href="store.html">お店情報</a></li>
                 </ul>
             </nav>
         </div>
@@ -40,7 +40,8 @@
             <li>レシピ紹介</li>
         </ul>
 
-        <article>
+        <div class="layout-with-aside">
+        <article class="main-content">
             <!--validatorエラー対策-->
             <h1 class="dummy"></h1>
             <h1 class="subhead">レシピ紹介：フォーの作り方</h1>
@@ -51,6 +52,7 @@
                 <ul>
                     <li><a href="#sec1">本格フォーとは</a></li>
                     <li><a href="#sec2">材料（2人分）</a></li>
+                    <li><a href="#video-section">作り方動画</a></li>
                     <li><a href="#sec3">作り方の手順</a></li>
                     <li><a href="#sec4">豆知識：フォーの地域差</a></li>
                 </ul>
@@ -81,7 +83,18 @@
                 <p class="sentou"><a href="#pagetop">▲このページの先頭へ</a></p>
             </section>
 
-            <section class="content-section" id="sec3">
+                        <section class="point-section" id="video-section">
+                <h2>作り方動画</h2>
+                <video src="pho_recipe.mp4" poster="pho_recipe_poster.jpg" preload="none" controls width="700" height="394">
+                    <source src="pho_recipe.mp4" type="video/mp4">
+                    <source src="pho_recipe.webm" type="video/webm">
+                    お使いのブラウザは動画再生に対応していません。<a href="pho_recipe.mp4">動画ファイル（MP4）をダウンロード</a>してご覧ください。
+                </video>
+                <p>本格フォーの作り方を5つのステップにまとめた短い動画である。文章だけでは伝わりにくい香りや仕上がりのイメージを、動画で確認してから作ると失敗しにくい。</p>
+                <p class="sentou"><a href="#pagetop">▲このページの先頭へ</a></p>
+            </section>
+
+<section class="content-section" id="sec3">
                 <h2>作り方の手順</h2>
                 <ol class="news-list">
                     <li>鍋に水とスープの素、しょうが、スターアニスを入れて中火で15分ほど煮込み、香りを引き出す。</li>
@@ -101,6 +114,18 @@
             </section>
 
         </article>
+
+            <!-- サイドメニュー：第14回 Ch.9 aside要素の練習 -->
+            <aside class="side-menu" id="side-menu">
+                <h1>関連記事</h1>
+                <ul>
+                    <li><a href="contents2.html">食材ガイド：日本で手に入るベトナム食材</a></li>
+                    <li><a href="contents3.html">食文化コラム：ベトナムと日本の食文化</a></li>
+                    <li><a href="index.html#news">トップページの最新情報</a></li>
+                </ul>
+                <p><span class="point-word">人気No.1</span> レシピとしてよく読まれています。ぜひ他の記事もご覧ください。</p>
+            </aside>
+        </div>
     </main>
 
     <footer>
